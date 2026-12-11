@@ -3,8 +3,7 @@
     {
       "label": "Latest (5.2.10)",
       "href": "/latest/",
-      "release": "5.2.10",
-      "current": true
+      "release": "5.2.10"
     },
     {
       "label": "5.1.5",
@@ -17,9 +16,9 @@
       "release": "5.0.6"
     },
     {
-      "label": "4.10.25",
+      "label": "4.10.26",
       "href": "/4.10.x/",
-      "release": "4.10.25"
+      "release": "4.10.26"
     }
   ]
 }
