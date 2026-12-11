@@ -1,9 +1,9 @@
 {
   "versions": [
     {
-      "label": "Latest (5.2.9)",
+      "label": "Latest (5.2.10)",
       "href": "/latest/",
-      "release": "5.2.9",
+      "release": "5.2.10",
       "current": true
     },
     {
